@@ -1,0 +1,10 @@
+# ninja log v7
+9	1930	7895196790787170	CMakeFiles/delivery_system.dir/src/components.cpp.obj	82b3e8c56567a771
+58	5833	7895783062398618	CMakeFiles/delivery_system.dir/src/main.cpp.obj	202aa2f098f35e9e
+39	2577	7895196791108775	CMakeFiles/delivery_system.dir/src/quad_tree.cpp.obj	5ac135a8ebcb8600
+47	2927	7895196791169287	CMakeFiles/delivery_system.dir/src/route_optimizer.cpp.obj	7dfc4db42f6e4281
+19	3095	7895199486073304	CMakeFiles/delivery_system.dir/src/network.cpp.obj	33b032d76598bd0b
+11	3995	7895199041165999	CMakeFiles/delivery_system.dir/src/delivery_system.cpp.obj	4174f810c9ce60a8
+5834	8200	7895783120202680	delivery_system.exe	9a5be8b09d7fbf29
+15	1297	7895783781328094	CMakeFiles/delivery_system.dir/src/main.cpp.obj	202aa2f098f35e9e
+1298	1474	7895783794143983	delivery_system.exe	9a5be8b09d7fbf29
